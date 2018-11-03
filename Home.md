@@ -2,7 +2,7 @@
 
 # Listas doblemente enlazadas
 
-Una lista doblemente enlazada, es una estructura de datos que consiste en un conjunto de nodos enlazados secuencialmente. Cada nodo contiene dos campos o enlaces, que son referencias al nodo siguiente y al anterior en la secuencia de nodos y el espacio para almacenar el dato. Un enlace al nodo anterior y un enlace al nodo siguiente. El ultimo nodo apuntan a un tipo de nodo que marca el final de la lista, normalmente un nodo centinela o puntero nulo,para facilitar el recorrido de la lista. El doble enlace de los nodos permite recorrer la lista en cualquier dirección. Mientras que agregar o eliminar un nodo en una lista doblemente enlazada requiere cambiar más enlaces que en estas mismas operaciones en una lista enlazada simple por lo que la vuelve un poco más compleja.
+Una lista doblemente enlazada, es una estructura de datos que consiste en un conjunto de nodos enlazados secuencialmente. Cada nodo contiene dos campos o enlaces, que son referencias al nodo siguiente y al anterior en la secuencia de nodos y el espacio para almacenar el dato. Un enlace al nodo anterior y un enlace al nodo siguiente. El ultimo nodo apuntan a un tipo de nodo que marca el final de la lista, normalmente un nodo centinela o puntero nulo, para facilitar el recorrido de la lista. El doble enlace de los nodos permite recorrer la lista en cualquier dirección. Mientras que agregar o eliminar un nodo en una lista doblemente enlazada requiere cambiar más enlaces que en estas mismas operaciones en una lista enlazada simple por lo que la vuelve un poco más compleja.
 
 # Algoritmos de búsqueda
 
@@ -27,19 +27,19 @@ Este algoritmo, incrementa continuamente el tamaño de un árbol, comenzando por
 
 # Pathfinding
 
-Primeramente el algoritmo divide  el área de búsqueda en una matriz bidimensional o tridimensional, en donde, este anota en cada casilla de las matrices que cuadros pueden ser transitables y que cuadros no lo son; luego de realizar esto, dibuja la trayectoria hasta su objetivo; siguiendo los pasos a continuación:
+Primeramente el algoritmo divide el área de búsqueda en una matriz bidimensional o tridimensional, en donde, este anota en cada casilla de las matrices que cuadros pueden ser transitables y que cuadros no lo son; luego de realizar esto, dibuja la trayectoria hasta su objetivo; siguiendo los pasos a continuación:
 Primeramente, se agrega el nodo inicial a una lista para poder analizar sus respectivos datos. Seguidamente, se agregan a la lista todos los nodos que sean transitables, evitando los obstáculos.
-Finalmente, se extrae el nodo inicial y se agrega a la lista definitiva donde se guardara la trayectoria y se sacara de esa lista el nodo de menor costo y será nombrado como inicial así, este paso se repitirá infinidad de veces hasta llegar al nodo final.
+Finalmente, se extrae el nodo inicial y se agrega a la lista definitiva donde se guardara la trayectoria y se sacará de esa lista el nodo de menor costo y será nombrado como inicial así, este paso se repetirá infinidad de veces hasta llegar al nodo final.
 
 # Dijkstra
 
 El algoritmo Dijkstra funciona de la siguiente forma:
 La entrada es una grafo G = (X,Y) y el nodo inicial es el que le pertenece a X. X es el set de nodos y Y es el set de caminos o conexiones entre cada nodo dentro de G. Adicionalmente se tiene una función para pesar los nodos W (U, V) o para todo (U, V) que pertenezca a Y. El algoritmo divide los nodos, X, en dos conjuntos distintos (que no tienen elementos en común), X = R%Q.
 En donde R guarda los caminos más cortos tomados o por tomar y el conjunto Q; los nodos a avanzar contemplando todas las posibilidades siguientes la función g(v) es la encargada de guardar los caminos más cortos, sin embargo, es más importante almacenar los nodos tomados así como sus antecesores y sucesores.
-Así de a forma de almacenamiento anterior, se reconstruirá el camino más corto retrocediendo y, en caso de existir otro camino óptimo, se utiliza el ultimo recordado. 
+Así de la forma de almacenamiento anterior, se reconstruirá el camino más corto retrocediendo y, en caso de existir otro camino óptimo, se utiliza el ultimo recordado. 
 Inicio (Rompe Casillas)
 
-Se llama rompe casillas a expandir los nodos más cercanos a objetivos, siempre y cunado no exista ningún tipo de obstáculo de esta forma se escogerán primeramente los nodos que se encuentren más cercanos al objetivo, trazando el método no puede ser explicado, pero de no existir el rendimiento mejora considerablemente.
+Se llama rompe casillas a expandir los nodos más cercanos a objetivos, siempre y cuando no exista ningún tipo de obstáculo de esta forma se escogerán primeramente los nodos que se encuentren más cercanos al objetivo, trazando el método no puede ser explicado, pero de no existir el rendimiento mejora considerablemente.
 
 # Bibliografía 
 
