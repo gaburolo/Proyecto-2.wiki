@@ -29,7 +29,7 @@ Este algoritmo, incrementa continuamente el tamaño de un árbol, comenzando por
 
 Primeramente el algoritmo divide el área de búsqueda en una matriz bidimensional o tridimensional, en donde, este anota en cada casilla de las matrices que cuadros pueden ser transitables y que cuadros no lo son; luego de realizar esto, dibuja la trayectoria hasta su objetivo; siguiendo los pasos a continuación:
 Primeramente, se agrega el nodo inicial a una lista para poder analizar sus respectivos datos. Seguidamente, se agregan a la lista todos los nodos que sean transitables, evitando los obstáculos.
-Finalmente, se extrae el nodo inicial y se agrega a la lista definitiva donde se guardara la trayectoria y se sacará de esa lista el nodo de menor costo y será nombrado como inicial así, este paso se repetirá infinidad de veces hasta llegar al nodo final.
+Finalmente, se extrae el nodo inicial y se agrega a la lista definitiva donde se guardará la trayectoria y se sacará de esa lista el nodo de menor costo y será nombrado como inicial así, este paso se repetirá infinidad de veces hasta llegar al nodo final.
 
 # Dijkstra
 
